@@ -1,14 +1,18 @@
 {
-    "latestVersion":  "1.0.0",
+    "latestVersion":  "1.0.1",
     "minRequiredVersion":  "1.0.0",
-    "publishedAtUtc":  "2026-12-31T15:32:49Z",
+    "publishedAtUtc":  "2026-12-31T15:49:52Z",
     "changelogSk":  [
-                        "Prvé online vydanie Denmar Legends s novou Blender grafikou, multiplayer serverom a automatickými aktualizáciami."
+                        "Obnovené pôvodné plynulé animácie šampiónov, VFX schopností a detailné bojové UI/HUD.",
+                        "Čisté napojenie obnoveného klienta na online multiplayer server (matchmaking s botmi, súkromné miestnosti s kódom a ranky).",
+                        "Zachovaný Android Landscape fullscreen bez čierneho výrezu a funkčná kontrola aktualizácií."
                     ],
     "changelogEn":  [
-                        "Initial online release of Denmar Legends with new Blender visuals, multiplayer server, and automatic updates."
+                        "Restored original smooth champion animations, ability VFX, and detailed combat UI/HUD.",
+                        "Cleanly connected the restored client to the online multiplayer server (bot-fill matchmaking, private room codes, and ranked tiers).",
+                        "Preserved Android Landscape fullscreen without cutout bars and in-game auto-update checks."
                     ],
-    "androidApkUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.0/DenmarLegends.apk",
-    "windowsDownloadUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.0/DenmarLegends-Windows.zip",
-    "releasePageUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/tag/v1.0.0"
+    "androidApkUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.1/DenmarLegends.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.1/DenmarLegends-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/tag/v1.0.1"
 }

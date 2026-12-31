@@ -1,0 +1,14 @@
+{
+    "latestVersion":  "1.0.0",
+    "minRequiredVersion":  "1.0.0",
+    "publishedAtUtc":  "2026-12-31T15:31:56Z",
+    "changelogSk":  [
+                        "Prvé online vydanie Denmar Legends s novou Blender grafikou, multiplayer serverom a automatickými aktualizáciami."
+                    ],
+    "changelogEn":  [
+                        "Initial online release of Denmar Legends with new Blender visuals, multiplayer server, and automatic updates."
+                    ],
+    "androidApkUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.0/DenmarLegends.apk",
+    "windowsDownloadUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/download/v1.0.0/DenmarLegends-Windows.zip",
+    "releasePageUrl":  "https://github.com/markub7b/denmar-legends-releases/releases/tag/v1.0.0"
+}
